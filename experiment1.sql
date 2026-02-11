@@ -1,0 +1,1 @@
+create table master_employee as select* from employee;
